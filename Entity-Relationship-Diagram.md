@@ -1,1 +1,1 @@
-ERD goes here
+![](GameGroups/wikiImages/ERDVisioDiagram.png)
