@@ -1,1 +1,1 @@
-![](GameGroups/wikiImages/ERDVisioDiagram.png)
+![](https://github.com/pjholyoke/GameGroups/blob/master/wikiImages/ERDVisioDiagram.png)
