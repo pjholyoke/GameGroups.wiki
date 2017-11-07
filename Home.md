@@ -2,6 +2,14 @@
 
 Below you will find links to each section of the documentation that is available for the project.
 
+### Items left to do:
+- API Specification
+- Write out some tickets
+- Start setting up project environments
+- Probably need seperate repos for backend and frontend
+
+---
+
 1. [Gantt Chart](https://github.com/pjholyoke/GameGroups/wiki/Gantt-Chart)
 2. [Wireframes](https://github.com/pjholyoke/GameGroups/wiki/Wireframes)
 3. [Invision Site](#) // TODO: Update this
